@@ -1,0 +1,267 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aik" = (
+/obj/machinery/computer/camera_advanced/xenobio{
+	dir = 4
+	},
+/turf/open/floor/iron/white,
+/area/template_noop)
+"aza" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"byI" = (
+/obj/structure/table/reinforced,
+/obj/item/storage/box/syringes,
+/obj/item/reagent_containers/cup/glass/waterbottle,
+/obj/item/storage/box/monkeycubes,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"bLS" = (
+/obj/structure/window/reinforced/plasma{
+	dir = 4
+	},
+/obj/structure/window/reinforced/plasma{
+	dir = 1
+	},
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"dEU" = (
+/obj/machinery/light/floor,
+/obj/structure/closet/secure_closet/cytology,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"dFc" = (
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/east,
+/obj/structure/tank_dispenser/oxygen,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"dVY" = (
+/obj/modular_map_connector,
+/turf/template_noop,
+/area/template_noop)
+"haD" = (
+/obj/machinery/smartfridge/extract,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"hXK" = (
+/obj/structure/window/reinforced/plasma{
+	dir = 1
+	},
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"jkm" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"jxp" = (
+/obj/machinery/light/floor,
+/turf/template_noop,
+/area/template_noop)
+"jBw" = (
+/obj/machinery/light/floor,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"kgz" = (
+/obj/structure/window/reinforced/plasma,
+/obj/structure/window/reinforced/plasma{
+	dir = 8
+	},
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"lym" = (
+/obj/structure/cable,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"mBD" = (
+/obj/structure/window/reinforced/plasma{
+	dir = 8
+	},
+/turf/open/floor/iron/kitchen_coldroom/freezerfloor{
+	temperature = 0
+	},
+/area/template_noop)
+"nNk" = (
+/turf/template_noop,
+/area/template_noop)
+"ohz" = (
+/turf/open/floor/iron/white,
+/area/template_noop)
+"ouB" = (
+/obj/structure/window/reinforced/plasma{
+	dir = 1
+	},
+/obj/item/toy/plush/slimeplushie{
+	name = "kolobok";
+	desc = "He ran away from Grandpa, He ran away from Grandma, But the Soviet scientists caught up with him...";
+	greyscale_colors = "#d6b600#000000"
+	},
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"oNA" = (
+/obj/machinery/light/floor,
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"pkR" = (
+/obj/machinery/processor/slime,
+/obj/structure/table/reinforced,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"pXP" = (
+/obj/structure/window/reinforced/plasma{
+	dir = 4
+	},
+/turf/open/floor/iron/kitchen_coldroom/freezerfloor{
+	temperature = 0
+	},
+/area/template_noop)
+"qJn" = (
+/obj/structure/sign/departments/xenobio/directional,
+/turf/template_noop,
+/area/template_noop)
+"qPz" = (
+/obj/machinery/door/window/brigdoor/left,
+/obj/structure/fans/tiny,
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"qXX" = (
+/obj/machinery/monkey_recycler,
+/obj/machinery/airalarm/directional/east,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"rpm" = (
+/obj/structure/window/reinforced/plasma{
+	dir = 8
+	},
+/obj/structure/window/reinforced/plasma{
+	dir = 1
+	},
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"ulg" = (
+/obj/structure/sign/xenobio_guide/directional/south,
+/obj/structure/table/reinforced,
+/obj/item/stack/sheet/mineral/plasma/five,
+/obj/machinery/reagentgrinder,
+/obj/machinery/light/floor,
+/obj/machinery/camera/autoname/directional/south,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"unQ" = (
+/obj/machinery/door/window/brigdoor/right,
+/obj/structure/fans/tiny,
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"uxl" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/light/floor,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"uVP" = (
+/mob/living/basic/slime,
+/obj/structure/window/reinforced/plasma{
+	dir = 1
+	},
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"vJP" = (
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
+	},
+/turf/open/floor/iron/white,
+/area/template_noop)
+"wxU" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 8
+	},
+/obj/structure/cable,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"wVf" = (
+/obj/structure/window/reinforced/plasma,
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+"xob" = (
+/obj/structure/window/reinforced/plasma,
+/obj/structure/window/reinforced/plasma{
+	dir = 4
+	},
+/turf/open/floor/engine/xenobio,
+/area/template_noop)
+
+(1,1,1) = {"
+nNk
+qJn
+nNk
+uxl
+nNk
+nNk
+dVY
+"}
+(2,1,1) = {"
+nNk
+hXK
+unQ
+aza
+pkR
+aik
+nNk
+"}
+(3,1,1) = {"
+oNA
+ouB
+wVf
+aza
+ohz
+ohz
+ulg
+"}
+(4,1,1) = {"
+mBD
+bLS
+xob
+aza
+ohz
+ohz
+haD
+"}
+(5,1,1) = {"
+pXP
+rpm
+kgz
+aza
+ohz
+ohz
+byI
+"}
+(6,1,1) = {"
+oNA
+uVP
+wVf
+wxU
+lym
+ohz
+dEU
+"}
+(7,1,1) = {"
+nNk
+hXK
+qPz
+vJP
+dFc
+qXX
+jxp
+"}
+(8,1,1) = {"
+nNk
+nNk
+jkm
+jBw
+jkm
+nNk
+nNk
+"}

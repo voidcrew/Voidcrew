@@ -113,3 +113,25 @@
 	map_file = "soviet_spacecraft/spektr_module.dmm"
 	is_default = FALSE
 	desc = "Laboratory equipment module"
+
+/datum/ship_upgrade_module/soviet_spacecraft_kvant_module
+	part_cost = list()
+	id = "kvant_module"
+	name = "Kvant module"
+	slot = "docking_module"
+	for_ship = /datum/map_template/shuttle/voidcrew/soviet_spacecraft
+	for_theme = list("standard")
+	map_file = "soviet_spacecraft/kvant_module.dmm"
+	is_default = FALSE
+	desc = "A research module designed for astrophysical and biological experiments. It carries its own docking port, life-support systems, scientific racks and storage."
+
+/datum/ship_upgrade_module/soviet_spacecraft_docking_unit
+	part_cost = list()
+	id = "docking_unit"
+	name = "Docking unit"
+	slot = "docking_module"
+	for_ship = /datum/map_template/shuttle/voidcrew/soviet_spacecraft
+	for_theme = list("standard")
+	map_file = "soviet_spacecraft/docking_unit.dmm"
+	is_default = FALSE
+	desc = "A docking unit for safe and reliable docking operations as part of the joint flight program, with ports for crewed and cargo spacecraft."

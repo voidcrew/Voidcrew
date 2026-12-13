@@ -138,6 +138,28 @@
           "standard"
         ],
         "Default": false
+      },
+      {
+        "ID": "kvant_module",
+        "Name": "Kvant module",
+        "Slot": "docking_module",
+        "File": "soviet_spacecraft/kvant_module.dmm",
+        "Description": "A research module designed for astrophysical and biological experiments. It carries its own docking port, life-support systems, scientific racks and storage.",
+        "Themes": [
+          "standard"
+        ],
+        "Default": false
+      },
+      {
+        "ID": "docking_unit",
+        "Name": "Docking unit",
+        "Slot": "docking_module",
+        "File": "soviet_spacecraft/docking_unit.dmm",
+        "Description": "A docking unit for safe and reliable docking operations as part of the joint flight program, with ports for crewed and cargo spacecraft.",
+        "Themes": [
+          "standard"
+        ],
+        "Default": false
       }
     ]
   },
@@ -147,6 +169,8 @@
   "PartCosts": {
     "module/anotheer": {},
     "module/another": {},
+    "module/docking_unit": {},
+    "module/kvant_module": {},
     "module/solars_broken": {},
     "module/solars_working": {},
     "module/spektr_module": {},
