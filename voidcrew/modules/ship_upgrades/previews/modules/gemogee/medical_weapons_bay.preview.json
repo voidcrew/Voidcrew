@@ -1,0 +1,26 @@
+{
+ "hulls": {},
+ "modules": {
+  "gemogee/medical_weapons_bay.dmm": {
+   "connector": [
+    1,
+    1
+   ],
+   "height": 15,
+   "themes": {
+    "medical_runner": {
+     "connector": [
+      1,
+      1
+     ],
+     "height": 15,
+     "png": "gemogee_medical_weapons_bay_medical_runner.png",
+     "src_md5": "830223a3794deed69407b1955d30b64b",
+     "width": 9
+    }
+   },
+   "width": 9
+  }
+ },
+ "tile_px": 32
+}

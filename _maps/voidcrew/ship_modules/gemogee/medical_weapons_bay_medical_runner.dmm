@@ -1,0 +1,550 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"avq" = (
+/obj/structure/sign/poster/contraband/imperial_propaganda/directional/north,
+/obj/effect/spawner/random/structure/tank_holder,
+/obj/effect/turf_decal/delivery/white,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"aRo" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"bxl" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"ckT" = (
+/obj/modular_map_connector,
+/turf/template_noop,
+/area/template_noop)
+"cuY" = (
+/obj/item/stack/cable_coil/thirty,
+/obj/item/stack/cable_coil/thirty{
+	pixel_x = 12;
+	pixel_y = -13
+	},
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"cYU" = (
+/turf/template_noop,
+/area/template_noop)
+"dVl" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/restraints/handcuffs/cable,
+/obj/effect/turf_decal/caution/stand_clear/white{
+	dir = 8
+	},
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/machinery/button/door{
+	dir = 4;
+	id = "gemogee_weapon_1";
+	name = "Blast Door Control";
+	pixel_x = -11;
+	pixel_y = 20
+	},
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"dZP" = (
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 8
+	},
+/obj/structure/sign/warning/electric_shock/directional/north,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fans/tiny,
+/obj/machinery/door/poddoor{
+	id = "gemogee_weapon_2";
+	name = "Cargo Bay Blast Door"
+	},
+/turf/open/floor/iron/smooth,
+/area/template_noop)
+"eks" = (
+/obj/structure/frame/machine,
+/obj/effect/turf_decal/trimline/yellow/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/delivery/white,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"eVb" = (
+/obj/effect/turf_decal/trimline/yellow/warning{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"fDp" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"fNR" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/item/stack/cable_coil/cut,
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"fVo" = (
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 8
+	},
+/obj/structure/sign/warning/electric_shock/directional/south,
+/obj/effect/decal/cleanable/glass/plastitanium,
+/obj/effect/decal/cleanable/glass/plastitanium/screws{
+	pixel_x = 13;
+	pixel_y = 7
+	},
+/obj/structure/fans/tiny,
+/obj/machinery/door/poddoor{
+	id = "gemogee_weapon_1";
+	name = "Cargo Bay Blast Door"
+	},
+/obj/effect/spawner/random/structure/grille,
+/turf/open/floor/iron/smooth,
+/area/template_noop)
+"hJe" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/greenglow,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"hLF" = (
+/obj/effect/spawner/random/structure/crate,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"hMD" = (
+/obj/effect/decal/cleanable/blood/oil,
+/obj/item/clothing/suit/utility/fire/firefighter,
+/obj/item/bot_assembly/firebot{
+	pixel_x = 9;
+	pixel_y = -9
+	},
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"hYn" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/spawner/random/maintenance,
+/obj/structure/table/reinforced,
+/obj/machinery/airalarm/directional/east,
+/obj/effect/turf_decal/siding/dark/corner{
+	dir = 4
+	},
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"jXe" = (
+/obj/structure/frame/machine,
+/obj/effect/turf_decal/siding/dark/corner,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"kkI" = (
+/obj/effect/turf_decal/trimline/yellow/corner,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/delivery/white,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"kFB" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/fuel_pool,
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"kLx" = (
+/obj/machinery/space_heater,
+/obj/effect/turf_decal/delivery/white,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"lvh" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/spawner/random/structure/crate,
+/obj/effect/turf_decal/caution/stand_clear/white{
+	dir = 8
+	},
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"lvE" = (
+/obj/effect/turf_decal/trimline/yellow/warning{
+	dir = 6
+	},
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"mgq" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/spawner/random/maintenance,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"mRb" = (
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/oil,
+/obj/structure/fans/tiny,
+/obj/machinery/door/poddoor{
+	id = "gemogee_weapon_2";
+	name = "Cargo Bay Blast Door"
+	},
+/turf/open/floor/iron/smooth,
+/area/template_noop)
+"nzc" = (
+/obj/effect/turf_decal/trimline/yellow/warning{
+	dir = 6
+	},
+/obj/effect/decal/cleanable/glass/titanium,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/blood/hitsplatter{
+	dir = 4
+	},
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"nJn" = (
+/obj/machinery/computer/camera_advanced/ship_combat,
+/obj/effect/decal/cleanable/cobweb,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"nLu" = (
+/obj/effect/turf_decal/trimline/yellow/warning{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/fuel_pool,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 4
+	},
+/obj/effect/spawner/random/structure/grille,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"nYz" = (
+/obj/effect/spawner/structure/window/reinforced/shuttle,
+/turf/open/floor/plating,
+/area/template_noop)
+"oDt" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/blood/footprints{
+	dir = 4
+	},
+/obj/effect/spawner/random/structure/grille,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"pjp" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/decal/cleanable/blood/oil,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"pJj" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/spawner/random/structure/crate_abandoned,
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"pYa" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/reinforced,
+/obj/item/storage/toolbox/ammobox{
+	pixel_y = 10
+	},
+/obj/item/storage/toolbox/electrical,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"qiK" = (
+/obj/structure/frame/machine,
+/obj/effect/turf_decal/trimline/yellow/corner{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/delivery/white,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"thc" = (
+/obj/structure/sign/poster/contraband/hacking_guide/directional/north,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"tSz" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/spawner/random/maintenance,
+/obj/machinery/button/door{
+	dir = 4;
+	id = "gemogee_weapon_2";
+	name = "Blast Door Control";
+	pixel_x = -9;
+	pixel_y = 20
+	},
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"vsM" = (
+/obj/effect/turf_decal/trimline/yellow/corner,
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/effect/turf_decal/delivery/white,
+/obj/structure/sign/poster/contraband/missing_gloves/directional/north,
+/turf/open/floor/engine/hull/reinforced,
+/area/template_noop)
+"wpB" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"ybC" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/table/reinforced,
+/obj/item/clothing/suit/space/nasavoid/old{
+	pixel_x = -5;
+	pixel_y = 4
+	},
+/obj/item/clothing/head/helmet/space/nasavoid/old{
+	pixel_x = 8
+	},
+/turf/open/floor/iron/herringbone,
+/area/template_noop)
+"yej" = (
+/obj/effect/turf_decal/siding/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red/half/contrasted{
+	dir = 4
+	},
+/obj/effect/spawner/random/structure/barricade,
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"yjo" = (
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/neutral/filled/warning{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating/dark{
+	dir = 8
+	},
+/obj/effect/spawner/random/structure/barricade,
+/obj/structure/fans/tiny,
+/obj/machinery/door/poddoor{
+	id = "gemogee_weapon_1";
+	name = "Cargo Bay Blast Door"
+	},
+/turf/open/floor/iron/smooth,
+/area/template_noop)
+
+(1,1,1) = {"
+cYU
+fDp
+fDp
+avq
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+kLx
+fDp
+fDp
+ckT
+"}
+(2,1,1) = {"
+cYU
+nJn
+cuY
+wpB
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+thc
+pYa
+ybC
+cYU
+"}
+(3,1,1) = {"
+cYU
+jXe
+fNR
+aRo
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+hMD
+aRo
+hYn
+cYU
+"}
+(4,1,1) = {"
+cYU
+fDp
+dVl
+yej
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+tSz
+lvh
+fDp
+cYU
+"}
+(5,1,1) = {"
+cYU
+nYz
+yjo
+fVo
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+dZP
+mRb
+fDp
+cYU
+"}
+(6,1,1) = {"
+cYU
+nYz
+hJe
+kFB
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+bxl
+pJj
+fDp
+cYU
+"}
+(7,1,1) = {"
+cYU
+fDp
+vsM
+qiK
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+kkI
+eks
+nYz
+cYU
+"}
+(8,1,1) = {"
+cYU
+fDp
+nzc
+nLu
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+lvE
+eVb
+nYz
+cYU
+"}
+(9,1,1) = {"
+cYU
+fDp
+pjp
+oDt
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+cYU
+hLF
+mgq
+fDp
+cYU
+"}

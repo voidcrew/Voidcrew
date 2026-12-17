@@ -1,0 +1,207 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"bhj" = (
+/obj/structure/table/glass,
+/obj/item/reagent_containers/dropper{
+	pixel_w = -2;
+	pixel_z = 5;
+	pixel_x = -4;
+	pixel_y = 4
+	},
+/obj/item/reagent_containers/syringe{
+	pixel_w = 1;
+	pixel_z = -1;
+	pixel_y = 6;
+	pixel_x = -5
+	},
+/obj/item/reagent_containers/cup/beaker/large{
+	pixel_w = -5;
+	pixel_z = 10;
+	pixel_y = -6;
+	pixel_x = 10
+	},
+/obj/item/clothing/glasses/science{
+	pixel_y = -2;
+	pixel_x = -13
+	},
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"ckM" = (
+/obj/structure/table/reinforced,
+/obj/item/paper_bin{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/item/pen{
+	pixel_x = 5;
+	pixel_y = 4
+	},
+/obj/item/assembly/igniter{
+	pixel_x = -7
+	},
+/obj/machinery/reagentgrinder{
+	pixel_x = -8;
+	pixel_y = 14
+	},
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"cBd" = (
+/obj/structure/table/glass,
+/obj/item/storage/box/beakers{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/obj/item/storage/bag/chemistry{
+	pixel_x = 5;
+	pixel_y = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"gtB" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/obj/item/storage/portable_chem_mixer{
+	pixel_y = 4
+	},
+/obj/structure/rack,
+/obj/machinery/airalarm/directional/east,
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"hEI" = (
+/obj/machinery/smartfridge/chemistry/preloaded,
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"hSm" = (
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/effect/turf_decal/siding{
+	dir = 6
+	},
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"ikV" = (
+/obj/machinery/chem_master,
+/obj/machinery/firealarm/directional/south,
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"iul" = (
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"iAO" = (
+/turf/closed/wall/mineral/titanium,
+/area/template_noop)
+"iCf" = (
+/obj/structure/table/reinforced,
+/obj/machinery/chem_heater{
+	pixel_y = 8
+	},
+/obj/structure/sign/poster/official/safety_eye_protection{
+	pixel_x = -32
+	},
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"iSy" = (
+/obj/effect/spawner/structure/window/reinforced/shuttle,
+/turf/template_noop,
+/area/template_noop)
+"jIj" = (
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/effect/turf_decal/siding{
+	dir = 5
+	},
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/item/kirbyplants/organic/plant5{
+	pixel_y = 24;
+	pixel_x = -11
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"jQe" = (
+/obj/structure/sink/directional/east,
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"myy" = (
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/effect/turf_decal/siding{
+	dir = 9
+	},
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"mMA" = (
+/obj/structure/table/glass,
+/obj/item/stack/sheet/mineral/plasma/five{
+	pixel_y = 2
+	},
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/machinery/light_switch/directional/north{
+	pixel_x = -11
+	},
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"ose" = (
+/obj/structure/chair/office{
+	name = "tactical swivel chair"
+	},
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/effect/turf_decal/siding{
+	dir = 10
+	},
+/obj/effect/turf_decal/tile/yellow/fourcorners,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/white,
+/area/template_noop)
+"pdp" = (
+/obj/machinery/chem_dispenser,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/white/diagonal,
+/area/template_noop)
+"pNY" = (
+/turf/template_noop,
+/area/template_noop)
+"uCQ" = (
+/obj/modular_map_connector,
+/turf/template_noop,
+/area/template_noop)
+"xKj" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+
+(1,1,1) = {"
+ckM
+jQe
+iCf
+pdp
+uCQ
+"}
+(2,1,1) = {"
+iul
+myy
+ose
+cBd
+iSy
+"}
+(3,1,1) = {"
+mMA
+jIj
+hSm
+ikV
+pNY
+"}
+(4,1,1) = {"
+bhj
+iul
+gtB
+xKj
+pNY
+"}
+(5,1,1) = {"
+xKj
+hEI
+xKj
+iAO
+pNY
+"}

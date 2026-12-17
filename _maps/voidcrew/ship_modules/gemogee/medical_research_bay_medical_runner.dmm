@@ -1,0 +1,263 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"bmA" = (
+/obj/machinery/autolathe,
+/turf/template_noop,
+/area/template_noop)
+"bHM" = (
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron,
+/area/template_noop)
+"dlt" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"dlV" = (
+/obj/structure/closet/crate/cargo,
+/obj/item/pickaxe,
+/obj/item/mining_scanner{
+	pixel_x = 8;
+	pixel_y = -7
+	},
+/obj/machinery/firealarm/directional/south{
+	pixel_x = -10
+	},
+/obj/machinery/light_switch/directional/south,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"dMw" = (
+/obj/structure/hedge,
+/obj/structure/flora/bush/flowers_pp{
+	pixel_y = 5
+	},
+/obj/structure/flora/bush/flowers_yw{
+	pixel_y = 5
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"ebC" = (
+/obj/structure/table/reinforced,
+/obj/item/storage/belt/utility/full,
+/obj/item/experi_scanner{
+	pixel_y = 5;
+	pixel_x = -6
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"fOF" = (
+/obj/structure/closet/crate/freezer,
+/obj/item/storage/box/monkeycubes{
+	pixel_y = -3;
+	pixel_x = -3
+	},
+/obj/item/storage/pill_bottle/mutadone{
+	pixel_x = 8;
+	pixel_y = -4
+	},
+/obj/item/clothing/gloves/latex{
+	pixel_x = 1;
+	pixel_y = -8
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"gbT" = (
+/obj/effect/turf_decal/siding/purple,
+/turf/open/floor/iron/white/small,
+/area/template_noop)
+"hKk" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 4
+	},
+/obj/structure/fake_stairs/directional/north,
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"ink" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 4
+	},
+/obj/structure/fake_stairs/directional/south,
+/turf/open/floor/iron/dark,
+/area/template_noop)
+"ipY" = (
+/obj/effect/turf_decal/siding/purple{
+	dir = 8
+	},
+/obj/machinery/dna_scannernew,
+/turf/open/floor/iron/white/herringbone,
+/area/template_noop)
+"iua" = (
+/obj/machinery/door/window/brigdoor/left/directional/east,
+/obj/structure/window/reinforced/spawner/directional/south,
+/obj/machinery/rnd/server/ship,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"iFH" = (
+/obj/structure/closet/crate/medical,
+/obj/item/defibrillator/loaded,
+/obj/item/storage/medkit/regular,
+/obj/item/storage/medkit/toxin{
+	pixel_y = -6;
+	pixel_x = 3
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"oZL" = (
+/obj/machinery/suit_storage_unit/rd,
+/turf/template_noop,
+/area/template_noop)
+"qDN" = (
+/obj/effect/turf_decal/siding/purple{
+	dir = 1
+	},
+/obj/structure/table/reinforced/rglass,
+/obj/item/flesh_shears{
+	pixel_y = 2
+	},
+/obj/item/sequence_scanner,
+/turf/open/floor/iron/white/herringbone,
+/area/template_noop)
+"qLj" = (
+/obj/effect/turf_decal/siding/purple{
+	dir = 10
+	},
+/obj/item/banner/science,
+/turf/open/floor/iron/white/small,
+/area/template_noop)
+"rax" = (
+/turf/template_noop,
+/area/template_noop)
+"riL" = (
+/obj/effect/turf_decal/siding/purple,
+/obj/machinery/rnd/production/circuit_imprinter,
+/turf/open/floor/iron/white/small,
+/area/template_noop)
+"rtw" = (
+/obj/effect/turf_decal/siding/purple{
+	dir = 9
+	},
+/turf/open/floor/iron/white/herringbone,
+/area/template_noop)
+"ryw" = (
+/obj/effect/turf_decal/siding/purple{
+	dir = 1
+	},
+/turf/open/floor/iron/white/herringbone,
+/area/template_noop)
+"scf" = (
+/obj/machinery/airalarm/directional/east,
+/obj/machinery/rnd/production/protolathe,
+/turf/open/floor/iron/white/small,
+/area/template_noop)
+"sTY" = (
+/obj/structure/table/reinforced,
+/obj/effect/turf_decal/siding/purple{
+	dir = 8
+	},
+/obj/item/modular_computer/laptop/preset/civilian{
+	pixel_y = 6
+	},
+/turf/open/floor/iron/white/small,
+/area/template_noop)
+"tRg" = (
+/obj/modular_map_connector,
+/turf/template_noop,
+/area/template_noop)
+"vkE" = (
+/obj/structure/rack,
+/obj/item/storage/box/stockparts/basic,
+/obj/item/stock_parts/servo/pico{
+	pixel_y = -5;
+	pixel_x = -5
+	},
+/obj/item/stock_parts/matter_bin/adv,
+/turf/template_noop,
+/area/template_noop)
+"wql" = (
+/obj/machinery/computer/dna_console{
+	dir = 1
+	},
+/turf/open/floor/iron/white/herringbone,
+/area/template_noop)
+
+(1,1,1) = {"
+dlt
+dMw
+rax
+rax
+rax
+dlV
+tRg
+"}
+(2,1,1) = {"
+iua
+ebC
+rax
+vkE
+rax
+fOF
+iFH
+"}
+(3,1,1) = {"
+hKk
+bHM
+rax
+bmA
+rax
+bHM
+ink
+"}
+(4,1,1) = {"
+sTY
+qLj
+rax
+oZL
+rax
+rtw
+ipY
+"}
+(5,1,1) = {"
+scf
+gbT
+rax
+rax
+rax
+ryw
+wql
+"}
+(6,1,1) = {"
+dlt
+riL
+rax
+rax
+rax
+qDN
+dlt
+"}

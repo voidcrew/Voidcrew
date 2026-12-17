@@ -1,0 +1,302 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aos" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/structure/closet/crate/cargo,
+/obj/item/stack/ore/plasma,
+/obj/item/stack/ore/plasma,
+/obj/item/stack/ore/plasma,
+/obj/item/stack/ore/plasma,
+/obj/item/stack/ore/plasma,
+/obj/item/stack/ore/plasma,
+/obj/item/stack/ore/plasma,
+/obj/item/stack/ore/plasma,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"azs" = (
+/obj/modular_map_connector,
+/turf/template_noop,
+/area/template_noop)
+"aFW" = (
+/obj/structure/table/reinforced,
+/obj/item/banner/cargo/mundane{
+	pixel_y = 11
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"djo" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 4
+	},
+/obj/structure/fake_stairs/directional/south,
+/turf/open/floor/iron,
+/area/template_noop)
+"fil" = (
+/obj/structure/railing,
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/item/stack/ore/iron,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"fkK" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/item/shovel{
+	pixel_x = -2
+	},
+/obj/item/pickaxe{
+	pixel_x = 5
+	},
+/obj/structure/rack,
+/obj/machinery/firealarm/directional/south{
+	pixel_x = -4
+	},
+/obj/machinery/light_switch/directional/south{
+	pixel_x = 7;
+	pixel_y = -33
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"fSV" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/structure/closet/crate/cargo,
+/obj/item/stack/ore/diamond,
+/obj/item/stack/ore/diamond,
+/obj/item/stack/ore/diamond,
+/obj/item/stack/ore/gold,
+/obj/item/stack/ore/gold,
+/obj/item/stack/ore/gold,
+/obj/item/stack/ore/gold,
+/obj/item/stack/ore/iron,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"goG" = (
+/obj/machinery/light/floor,
+/obj/machinery/autolathe,
+/turf/open/floor/iron/smooth_large,
+/area/template_noop)
+"gxb" = (
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 4
+	},
+/turf/open/floor/iron,
+/area/template_noop)
+"ilC" = (
+/obj/machinery/computer/order_console/mining,
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/machinery/airalarm/directional/east,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"ksv" = (
+/obj/structure/table/reinforced,
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = 10
+	},
+/obj/item/storage/toolbox/emergency{
+	pixel_y = 2
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"lqC" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"mjL" = (
+/obj/structure/table/reinforced,
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/item/pickaxe/drill/diamonddrill{
+	pixel_y = 9
+	},
+/obj/item/clothing/suit/jacket/bomber{
+	pixel_x = 6
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"msO" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/structure/closet/crate,
+/obj/item/storage/backpack/explorer,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"oVA" = (
+/obj/structure/ore_box,
+/turf/open/floor/catwalk_floor/iron_smooth,
+/area/template_noop)
+"pHs" = (
+/obj/item/storage/bag/ore{
+	pixel_x = -8;
+	pixel_y = 8
+	},
+/obj/item/storage/bag/ore{
+	pixel_x = 5;
+	pixel_y = 5
+	},
+/obj/item/storage/bag/ore{
+	pixel_x = -8;
+	pixel_y = -3
+	},
+/obj/structure/rack,
+/turf/open/floor/catwalk_floor/iron_smooth,
+/area/template_noop)
+"rHU" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/structure/closet/crate/miningcar,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"tHg" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/item/stack/ore/iron,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"uhH" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/structure/reagent_dispensers/fueltank,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"uhW" = (
+/turf/template_noop,
+/area/template_noop)
+"uHO" = (
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/structure/ore_box,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"vnX" = (
+/obj/structure/railing,
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/obj/structure/closet{
+	icon_state = "cmo";
+	name = "salvager closet"
+	},
+/obj/item/clothing/suit/hooded/explorer/survivor,
+/obj/item/storage/backpack/messenger/explorer{
+	pixel_x = -4;
+	pixel_y = -4
+	},
+/obj/item/clothing/mask/gas/explorer{
+	pixel_x = 8;
+	pixel_y = -5
+	},
+/obj/item/gun/energy/plasmacutter,
+/obj/item/storage/belt/utility/full/engi,
+/turf/open/floor/pod/light,
+/area/template_noop)
+"vUj" = (
+/obj/structure/closet/secure_closet/miner,
+/obj/effect/turf_decal/tile/brown/opposingcorners{
+	dir = 1
+	},
+/turf/open/floor/pod/light,
+/area/template_noop)
+"xed" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 4
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/red/line{
+	dir = 4
+	},
+/obj/structure/fake_stairs/directional/north,
+/turf/open/floor/iron,
+/area/template_noop)
+
+(1,1,1) = {"
+lqC
+vnX
+uhW
+uhW
+uhW
+fkK
+azs
+"}
+(2,1,1) = {"
+vUj
+fil
+uhW
+pHs
+uhW
+uHO
+uhH
+"}
+(3,1,1) = {"
+xed
+gxb
+uhW
+goG
+uhW
+gxb
+djo
+"}
+(4,1,1) = {"
+mjL
+ksv
+uhW
+oVA
+uhW
+rHU
+aos
+"}
+(5,1,1) = {"
+ilC
+tHg
+uhW
+uhW
+uhW
+tHg
+msO
+"}
+(6,1,1) = {"
+lqC
+aFW
+uhW
+uhW
+uhW
+fSV
+lqC
+"}

@@ -1,0 +1,196 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"duB" = (
+/obj/machinery/vending/drugs,
+/turf/open/floor/iron/small,
+/area/template_noop)
+"dRX" = (
+/obj/effect/turf_decal/trimline/blue/warning,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/small,
+/area/template_noop)
+"edO" = (
+/obj/effect/turf_decal/siding/blue/corner{
+	dir = 1
+	},
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/machinery/light_switch/directional/north{
+	pixel_x = -11
+	},
+/turf/open/floor/iron/small,
+/area/template_noop)
+"evC" = (
+/turf/closed/wall/mineral/titanium,
+/area/template_noop)
+"eQc" = (
+/obj/effect/turf_decal/trimline/blue,
+/obj/effect/turf_decal/trimline/blue/mid_joiner,
+/obj/effect/turf_decal/trimline/blue/mid_joiner{
+	dir = 1
+	},
+/obj/effect/turf_decal/trimline/blue/mid_joiner{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/blue/mid_joiner{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/template_noop)
+"gls" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"hmz" = (
+/obj/structure/railing,
+/obj/effect/turf_decal/trimline/blue/warning,
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/small,
+/area/template_noop)
+"hwG" = (
+/obj/structure/window/reinforced/spawner/directional/west,
+/obj/structure/window/reinforced/spawner/directional/north,
+/obj/structure/window/reinforced/spawner/directional/south,
+/obj/structure/window/reinforced/spawner/directional/east,
+/obj/structure/flora/bush/large{
+	pixel_y = -4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/iron/small,
+/area/template_noop)
+"jUv" = (
+/obj/structure/table/reinforced/rglass,
+/obj/item/storage/pill_bottle/iron{
+	pixel_x = 7;
+	pixel_y = 11
+	},
+/obj/item/storage/pill_bottle/epinephrine{
+	pixel_y = 6
+	},
+/obj/item/stack/medical/suture/medicated,
+/obj/item/stack/medical/suture{
+	pixel_y = -6;
+	pixel_x = 7
+	},
+/obj/effect/turf_decal/siding/blue/corner{
+	dir = 4
+	},
+/turf/open/floor/iron/small,
+/area/template_noop)
+"lDu" = (
+/obj/effect/turf_decal/trimline/blue/corner{
+	dir = 8
+	},
+/turf/open/floor/iron/small,
+/area/template_noop)
+"lMz" = (
+/obj/structure/table/optable,
+/turf/open/floor/iron/white/smooth_large,
+/area/template_noop)
+"mzk" = (
+/obj/effect/turf_decal/siding/blue{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/small,
+/area/template_noop)
+"qme" = (
+/obj/structure/railing,
+/obj/structure/table/reinforced/rglass,
+/obj/item/storage/pill_bottle/penacid{
+	pixel_x = -8;
+	pixel_y = 4
+	},
+/obj/item/storage/pill_bottle/multiver,
+/obj/effect/turf_decal/trimline/blue/warning,
+/turf/open/floor/iron/small,
+/area/template_noop)
+"qxj" = (
+/turf/template_noop,
+/area/template_noop)
+"qJg" = (
+/obj/effect/spawner/surgery_tray/full,
+/obj/structure/table/reinforced,
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 4
+	},
+/obj/machinery/firealarm/directional/south,
+/turf/open/floor/iron/white/smooth_large,
+/area/template_noop)
+"sTB" = (
+/obj/effect/spawner/structure/window/reinforced/shuttle,
+/turf/template_noop,
+/area/template_noop)
+"tAs" = (
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 1
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/template_noop)
+"weT" = (
+/obj/modular_map_connector,
+/turf/template_noop,
+/area/template_noop)
+"xxJ" = (
+/obj/structure/railing{
+	dir = 8
+	},
+/obj/structure/closet/crate/medical/department,
+/obj/item/storage/medkit/surgery,
+/obj/effect/turf_decal/trimline/blue/warning{
+	dir = 8
+	},
+/obj/machinery/airalarm/directional/east,
+/turf/open/floor/iron/small,
+/area/template_noop)
+"xHM" = (
+/obj/machinery/computer/operating{
+	dir = 1
+	},
+/obj/machinery/defibrillator_mount/directional/south,
+/turf/open/floor/iron/white/smooth_large,
+/area/template_noop)
+"xLo" = (
+/obj/effect/turf_decal/siding/thinplating{
+	dir = 5
+	},
+/turf/open/floor/iron/white/smooth_large,
+/area/template_noop)
+
+(1,1,1) = {"
+jUv
+qme
+tAs
+xHM
+weT
+"}
+(2,1,1) = {"
+mzk
+dRX
+eQc
+lMz
+sTB
+"}
+(3,1,1) = {"
+edO
+hmz
+xLo
+qJg
+qxj
+"}
+(4,1,1) = {"
+hwG
+lDu
+xxJ
+gls
+qxj
+"}
+(5,1,1) = {"
+gls
+duB
+gls
+evC
+qxj
+"}

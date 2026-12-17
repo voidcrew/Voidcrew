@@ -1,0 +1,26 @@
+{
+ "hulls": {
+  "gemogee_medical_runner": {
+   "height": 19,
+   "png": "ship_gemogee_medical_runner.png",
+   "slots": {
+    "medical_ship_bay": [
+     6,
+     7
+    ],
+    "medical_south_bay": [
+     7,
+     1
+    ],
+    "medical_wings": [
+     12,
+     3
+    ]
+   },
+   "src_md5": "81de61ec7bde0eecb331857e919c63de",
+   "width": 20
+  }
+ },
+ "modules": {},
+ "tile_px": 32
+}
