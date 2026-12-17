@@ -1,0 +1,245 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aea" = (
+/obj/structure/table/wood/fancy/red,
+/obj/effect/spawner/random/entertainment/money_medium{
+	pixel_x = 2;
+	pixel_y = 9
+	},
+/obj/effect/spawner/random/entertainment/money_medium{
+	pixel_x = 2;
+	pixel_y = 9
+	},
+/obj/machinery/light/floor,
+/obj/structure/curtain/bounty/start_closed{
+	pixel_y = 32
+	},
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"aiw" = (
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+	dir = 8
+	},
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"aDq" = (
+/obj/machinery/light/floor,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"bky" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"bBY" = (
+/obj/machinery/light/dim/directional,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"cRs" = (
+/obj/structure/table/wood/fancy/red,
+/obj/item/gun/ballistic/revolver/russian,
+/obj/effect/spawner/random/contraband/narcotics,
+/obj/effect/spawner/random/contraband/narcotics,
+/obj/effect/spawner/random/bureaucracy/briefcase,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"dxz" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 8
+	},
+/obj/structure/cable,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"eQA" = (
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"fjR" = (
+/obj/effect/spawner/random/trash/cigbutt,
+/obj/effect/decal/cleanable/ash,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"fSX" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/light/floor,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"iOa" = (
+/obj/structure/cable,
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"jrx" = (
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/east,
+/obj/structure/curtain/bounty/start_closed,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"krj" = (
+/obj/structure/closet/gimmick/russian,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"kZo" = (
+/obj/effect/spawner/random/bureaucracy/paper,
+/obj/effect/spawner/random/bureaucracy/folder{
+	pixel_y = 8;
+	pixel_x = -7
+	},
+/obj/structure/table/wood/fancy/red,
+/obj/effect/spawner/random/bureaucracy/stamp,
+/obj/machinery/light/floor,
+/obj/structure/curtain/bounty/start_closed{
+	pixel_y = 32
+	},
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"nsS" = (
+/turf/template_noop,
+/area/template_noop)
+"oxY" = (
+/obj/structure/table/wood/fancy/red,
+/obj/effect/spawner/random/entertainment/cigarette_pack{
+	pixel_y = 6
+	},
+/obj/effect/spawner/random/entertainment/cigarette_pack{
+	pixel_y = 1;
+	pixel_x = -5
+	},
+/obj/effect/spawner/random/entertainment/lighter,
+/obj/effect/spawner/random/special_lighter,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"oNn" = (
+/obj/machinery/light/dim/directional{
+	dir = 1
+	},
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"qyt" = (
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"sAK" = (
+/obj/machinery/computer/voidcrew_cargo,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"tdx" = (
+/obj/modular_map_connector,
+/turf/template_noop,
+/area/template_noop)
+"tYX" = (
+/obj/structure/chair/comfy/brown{
+	dir = 1
+	},
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"tZY" = (
+/obj/structure/mirror,
+/turf/closed/wall/mineral/titanium/nodiagonal,
+/area/template_noop)
+"ujm" = (
+/obj/machinery/airalarm/directional/east,
+/obj/item/reagent_containers/cup/jerrycan/space_cleaner,
+/obj/machinery/light/dim/directional/south,
+/obj/item/reagent_containers/spray/cleaner,
+/obj/structure/mop_bucket/janitorialcart{
+	dir = 4
+	},
+/obj/item/mop,
+/obj/effect/spawner/random/trash/janitor_supplies,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"vbB" = (
+/obj/structure/curtain/bounty/start_closed{
+	pixel_y = -32
+	},
+/obj/item/storage/belt/utility/full/engi,
+/obj/item/storage/belt/utility/full/inducer,
+/obj/item/storage/belt/utility/full/powertools,
+/obj/structure/rack,
+/obj/item/knife/combat/survival,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"vrv" = (
+/obj/structure/curtain/bounty,
+/turf/open/floor/carpet/green,
+/area/template_noop)
+"xQT" = (
+/obj/structure/curtain/bounty/start_closed{
+	pixel_y = -32
+	},
+/turf/open/floor/carpet/green,
+/area/template_noop)
+
+(1,1,1) = {"
+nsS
+nsS
+nsS
+fSX
+nsS
+nsS
+tdx
+"}
+(2,1,1) = {"
+nsS
+eQA
+eQA
+bky
+qyt
+cRs
+nsS
+"}
+(3,1,1) = {"
+oxY
+fjR
+eQA
+bky
+qyt
+oNn
+bBY
+"}
+(4,1,1) = {"
+aea
+eQA
+eQA
+bky
+vrv
+eQA
+xQT
+"}
+(5,1,1) = {"
+kZo
+eQA
+eQA
+bky
+qyt
+krj
+vbB
+"}
+(6,1,1) = {"
+sAK
+tYX
+eQA
+dxz
+iOa
+qyt
+tZY
+"}
+(7,1,1) = {"
+nsS
+eQA
+eQA
+aiw
+jrx
+ujm
+nsS
+"}
+(8,1,1) = {"
+nsS
+nsS
+qyt
+aDq
+qyt
+nsS
+nsS
+"}
